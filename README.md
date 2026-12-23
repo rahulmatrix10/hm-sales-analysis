@@ -184,6 +184,6 @@ hm-sales-analysis/
 ## About me
 
 **Rahul Ballidav**, aspiring data analyst, Bangalore
-GitHub:  https://public.tableau.com/app/profile/rahul.ballidav/viz/Book1_17978456405920/Dashboard   [github.com/rahulmatrix10](https://github.com/rahulmatrix10) · LinkedIn: [linkedin.com/in/rahulballidav07](https://www.linkedin.com/in/rahulballidav07)
+GitHub:  [View the live dashboard on Tableau Public](https://public.tableau.com/app/profile/rahul.ballidav/viz/Book1_17978456405920/Dashboard)  [github.com/rahulmatrix10](https://github.com/rahulmatrix10) · LinkedIn: [linkedin.com/in/rahulballidav07](https://www.linkedin.com/in/rahulballidav07)
 
 I built this project with guidance from an AI assistant (Claude). I ran every query, checked every number and built every file myself.
