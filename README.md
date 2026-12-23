@@ -103,11 +103,11 @@ All findings are about this sample. The sample is large, but results should be r
 
 **Excel dashboard**
 
-![Excel dashboard](screenshots/excel_dashboard.png)
+![Excel dashboard](screenshots/HM_Excel_Dashboard.png)
 
 **Tableau dashboard**
 
-![Tableau dashboard](screenshots/tableau_dashboard.png)
+![Tableau dashboard](screenshots/HM_Tableau_Dashboard.png)
 
 ---
 
